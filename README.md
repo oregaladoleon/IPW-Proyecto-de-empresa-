@@ -1,57 +1,37 @@
-# Plan de empresa del equipo
-
-IPE II · 2.º DAW. Documento único del equipo: cada persona trabaja en su copia y las aportaciones se fusionan sin pisar el trabajo de nadie.
-
-### Mi nombre (se firma cada aportación)
-
-Óscar Regalado León
+# Plan de empresa del equipo Número 3
+> Fecha: Diciembre del 2026
+> Autores: Pablo Abad Gil, Óscar Oramas Falcón, Óscar Pérez Fuentes.
 
 ### Nombre del equipo
 
-Equipo 3
-
-**Cómo trabajar en equipo.** 1) Cada persona escribe su nombre y rellena sus apartados. 2) Al terminar, guarda su copia y la sube a la carpeta compartida del equipo (aula virtual, nube del centro…). 3) Quien coordine pulsa «Fusionar» y elige todos los archivos a la vez: se conserva siempre la edición más reciente de cada campo. 4) Guarda el resultado y compártelo de nuevo. Para evitar pisaros, repartid apartados antes de empezar. Todo se guarda también automáticamente en este navegador.
+SolucionesNorte
 
 ## 1. Equipo y organización
-
-Quiénes sois, cómo os organizáis y cómo decidís.
 
 ### Nombre del proyecto
 
 Cuaderno de campo digital
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:25*
-
 ### Nombre provisional de la empresa o marca
 
-SolucionesNorte
-
-*Última edición: Óscar Regalado León · 30/11/26, 15:26*
+ SolucionesNorte Coop.
 
 ### Miembros y rol de cada persona
 
-- Pablo Abad Gil
-- Óscar Oramas Falcón
-- Óscar Pérez Fuentes
-- Oscar Regalado León
-
-*Última edición: Óscar Regalado León · 30/11/26, 15:27*
+- Pablo Abad Gil - Responsable de Márketing
+- Óscar Oramas Falcón - Responsable de Recursos Humanos
+- Óscar Pérez Fuentes - Vicepresidente Ejecutivo
+- Oscar Regalado León - Presidente Ejecutivo
 
 ### Herramientas y canales de trabajo
 
-Google Drive.
-
-*Última edición: Óscar Regalado León · 30/11/26, 15:27*
+Google Drive, repositorio para el trabajo colaborativo en GitHub.
 
 ### Cómo tomamos decisiones y resolvemos desacuerdos
 
 Se realizan propuestas individuales, estas se analizan por cada integrante del grupo y se debaten en las sesiones presenciales de los jueves.
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:27*
-
 ## 2. Idea, necesidad y propósito
-
-Parte de la necesidad detectada en la UT1. Persona destinataria concreta, hecho observado y propósito medible.
 
 ### Necesidad detectada (persona, necesidad y por qué importa)
 
