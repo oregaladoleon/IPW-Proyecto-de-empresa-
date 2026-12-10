@@ -147,9 +147,7 @@ Quién comprará o usará el producto y qué evidencia tenéis.
 
 ## 5. Modelo de negocio
 
-Cómo crea, entrega y captura valor la empresa (lienzo de modelo de negocio, con capa social y ambiental).
-
-### Propuesta de valor
+### 5.1. Propuesta de valor
 
 SolucionesNorte ofrece una herramienta digital que facilita la gestión y el registro de los tratamientos fitosanitarios de las explotaciones agrícolas.
 
@@ -169,7 +167,7 @@ Nuestra propuesta de valor se basa en:
 
 Nuestro objetivo es ahorrar tiempo a los agricultores y facilitar el cumplimiento de sus obligaciones documentales.
 
-### Canales y relación con la clientela
+### 5.2. Canales y relación con la clientela
 
 Los principales canales para llegar a nuestros clientes serán:
 
@@ -182,7 +180,7 @@ Los principales canales para llegar a nuestros clientes serán:
 La relación con los clientes se basará en una atención personalizada, asistencia técnica y formación inicial para facilitar el aprendizaje de la herramienta.
 
 También se ofrecerá soporte mediante correo electrónico y un apartado de ayuda dentro de la aplicación.
-### Fuentes de ingresos
+### 5.3. Fuentes de ingresos
 La principal fuente de ingresos será la contratación de suscripciones para utilizar la aplicación.
 
 Se plantean inicialmente las siguientes modalidades:
@@ -195,7 +193,7 @@ También se estudiará la posibilidad de ofrecer servicios adicionales de formac
 
 Los precios definitivos se establecerán después de analizar el mercado y los costes de mantenimiento del servicio.
 
-### Actividades, recursos y socios clave
+### 5.4. Actividades, recursos y socios clave
 
 Las principales actividades de SolucionesNorte serán:
 
@@ -215,7 +213,7 @@ Como socios clave se buscarán colaboraciones con:
 - Empresas proveedoras de alojamiento web y servicios tecnológicos.
 - Entidades relacionadas con la formación y digitalización del sector agrícola.
 
-### Estructura de costes principales
+### 5.5. Estructura de costes principales
 
 Los principales costes previstos para el funcionamiento de la empresa serán:
 
