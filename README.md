@@ -1,6 +1,6 @@
 # Plan de empresa del equipo Número 3
-> Fecha: Diciembre del 2026
-> Autores: Pablo Abad Gil, Óscar Oramas Falcón, Óscar Pérez Fuentes.
+> Fecha: Diciembre del 2026  
+> Autores: Pablo Abad Gil, Óscar Oramas Falcón, Óscar Pérez Fuentes, Óscar Regalado León.
 
 ### Nombre del equipo
 
@@ -29,7 +29,7 @@ Google Drive, repositorio para el trabajo colaborativo en GitHub.
 
 ### Cómo tomamos decisiones y resolvemos desacuerdos
 
-Se realizan propuestas individuales, estas se analizan por cada integrante del grupo y se debaten en las sesiones presenciales de los jueves.
+Se realizan propuestas individuales, estas se analizan por cada integrante del grupo y se debaten en las sesiones presenciales de los jueves. En el caso de que algún integrante no pueda completar su tarea a tiempo, se propone que se debe comunicar con antelación a la reunión presencial de los jueves con el fín de la reasignación de dicha actividad.
 
 ## 2. Idea, necesidad y propósito
 
@@ -37,61 +37,91 @@ Se realizan propuestas individuales, estas se analizan por cada integrante del g
 
 Registro de la gestión de la explotación en referencia al cuaderno de campo de uso de fitosanitarios en fincas agrícolas de una determinada entidad.
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:28*
-
 ### Reto: «¿Cómo podríamos…?»
 
 Nos planteamos cómo digitalizar estos registros de una manera cómodo, ágil y segura. Que permita su registro en una base de datos que permita consultas y elaboración de informes.
-
-*Última edición: Óscar Regalado León · 30/11/26, 15:30*
 
 ### Solución propuesta y qué la hace distinta
 
 Creación de una aplicación web que a través de formulario permita el registro por parte del usuario de los datos necesarios para el control y gestión del uso de fitosanitarios.
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:33*
-
 ### Propósito ético y sostenible en una frase
 
 Cumplir con la Directiva europea de accesibilidad, (UE) 2019/882.
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:36*
-
 ### Indicadores de impacto (1–2)
+
+Planteamos los siguientes indicadores a medir y controlar:
+
+* **Tiempo de registro y consulta**: se busca la reducción del tiempo medio dedicado a rellenar y localizar un tratamiento fitosanitario frente al cuaderno en papel. Los dos parámetros propuestos son: **minutos transcurridos por registro** y **porcentaje de registros completos sin errores en campos obligatorios**.
+
+* **Trazabilidad**: planteamos controlar el parámetro de **porcentaje de explotaciones con trazabilidad digital verificable**.
 
 ### Valores del equipo
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:36*
+Nuestros objetivos se encaminan hacia los siguientes valores:
+
+* **Accesibilidad e inclusión digital**: diseñar interfaces claras y sencillas orientadas hacia usuarios con menor competencias digitales.
+
+* **Seguridad y privacidad**: proteger los datos de la explotación y de los usuarios de acuerdo al (Reglamento General de Protección de Datos) en adelante RGPD.
+
+* **Utilidad práctica y estandarización de la información: se pretende agilizar la burocracia y facilitar la obtención de informes fiables, estandarizados y rápidos. 
+
+* **Compromiso social con la cultura Canaria**: contribuir a la renovación del sector primario en Tenerife.
 
 ## 3. Análisis del entorno y agentes
 
-Entorno general (político, económico, sociocultural, tecnológico, ecológico, legal) y específico (clientela, competencia, proveedores). Cita las fuentes (ISTAC, INE, etc.).
+<!--Entorno general (político, económico, sociocultural, tecnológico, ecológico, legal) y específico (clientela, competencia, proveedores). Cita las fuentes (ISTAC, INE, etc.).-->
 
 ### Observaciones realizadas (lugar, fecha, hechos)
 
+* **Norte de Tenerife (fincas agrícolas y Agencias de Extensión Agraria), noviembre de 2026**: Se constata que gran parte de los pequeños y medianos agricultores siguen anotando los tratamientos fitosanitarios en cuadernos en papel o en hojas sueltas, lo que dificulta la lectura, provoca pérdida de datos y complica la entrega de información ante inspecciones.
+
+* **Entorno de asesoramiento técnico (Tenerife), noviembre de 2026**: Los asesores técnicos invierten un tiempo elevado en transcribir y ordenar registros manuales de distintas explotaciones para generar informes válidos para la Administración.
+
 ### Mapa de agentes: quién es, tipo, poder e interés
 
-- Clientes: Agricultores y Administración. Presentan un interés alto e influencia alta.
-- Proveedores:
-- Competencia: ninguna.
-- Administraciones públicas:
-- Financiación:
+- Clientes: Agricultores, asesores técnicos que gestionan cuadernos de campo, Administración. Presentan un interés alto e influencia alta.  
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:52*
+- Proveedores: proveedores de alojamiento web, de servidores, dominios, herramientas de desarrollo, servicio de mapas y geolocalización, respaldo de datos.  
+
+- Competencia: plantillas en papel y hojas de cálculo por parte de los propios agricultores y asesores técnicos.  
+
+- Administraciones públicas: 
+    * **Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria**  que a través de la Dirección General de Agricultura y su Servicio de Sanidad Vegetal, gestiona las inspecciones en explotaciones agrarias, el control oficial de la comercialización de productos fitosanitarios y los análisis de residuos.
+
+    * **Registro Oficial de Productores y Operadores (ROPO)** a través de la administración autonómica tramita los carnés de manipulador de productos fitosanitarios y supervisa los establecimientos autorizados para su venta y aplicación en la isla.
+
+    * **Servicio de Inspección Fitopatológica en Frontera**  debido a que Canarias tiene la consideración de "País Tercero" a efectos fitosanitarios (Orden de 12 de marzo de 1987), este organismo autonómico controla la entrada de vegetales y productos vegetales en los puertos y aeropuertos de Tenerife para evitar plagas.
+
+    * **Ministerio de Agricultura, Pesca y Alimentación** es el responsable del Registro Oficial de Productos Fitosanitarios a nivel nacional (decide qué materias activas son legales en España) y coordina los Puestos de Control Fronterizo (PCF) en el Puerto de Santa Cruz de Tenerife y los aeropuertos (Tenerife Norte y Tenerife Sur) para mercancías procedentes de fuera de la Unión Europea.
+
+    * **Guardia Civil (SEPRONA)** el Servicio de Protección de la Naturaleza realiza labores de vigilancia policial, inspección de almacenes ilegales, control de vertidos de envases y persecución del tráfico o uso de fitosanitarios prohibidos.
+
+    * **Cabildo Insular de Tenerife** a través del Área de Sector Primario y las Agencias de Extensión Agraria repartidas por la isla, ofrece asesoramiento técnico a los agricultores, realiza seguimiento de plagas locales, gestiona alertas fitosanitarias insulares y colabora en campañas de erradicación.
+
+    * **Ayuntamientos** son los que tienen competencias sobre el control del uso de fitosanitarios en ámbitos no agrarios (parques, jardines públicos y vías urbanas) dentro de sus respectivos términos municipales, así como en la concesión de licencias de actividad para almacenes o comercios del sector.
+
+- Financiación: entidades bancarias locales (Cajasiete, CaixaBank), líneas de apoyo público al emprendimiento y economía social (Servicio Canario de Empleo, Cabildo de Tenerife) y capital propio de los socios cooperativistas. Presentan un interés medio y un poder alto en la fase inicial de puesta en marcha.
 
 ### Entorno general: factores que afectan al proyecto
+* **Políticos**: impulso institucional a la digitalización del sector primario y a la modernización de la gestión agraria desde las administraciones autonómicas y europeas (PAC y cuaderno digital de explotación).
 
-Envejecimiento de la población y personas mayores con dificultades con la administración electrónica, extensión de la fibra óptica y el 5G a zonas rurales de las islas, obligaciones de protección de datos del RGPD.
+* **Socioculturales**: Envejecimiento de la población y personas mayores con dificultades con la administración electrónica.
 
-*Última edición: Óscar Regalado León · 30/11/26, 15:56*
+* **Tecnológicos**: extensión de la fibra óptica y el 5G a zonas rurales de las islas.
+
+* **Legales**:  obligaciones de protección de datos del RGPD.
+
+* **Económicos**: costes asociados a la digitalización en pequeñas explotaciones y PYMES.
+
+* **Ecológicos**: control responsbale de fitosanitarios para reducir riesgos ambientales y mejorar la trazabilidad.
 
 ### Entorno específico: clientela, competencia, proveedores
 
-- Clientela: principalmente los agricultores que usen fitosanitarios y la propia Administración que es reponsable del registro de la información.
-- Competencia: actualmente ninguna dado que el registro se hace de manera manual.
-- Proveedores:
-
-*Última edición: Óscar Regalado León · 30/11/26, 15:59*
+* **Clientela**: principalmente agricultores y titulares de explotaciones agrícolas que aplican fitosanitarios, asesores técnicos que gestionan cuadernos de campo de terceros y, de forma indirecta, la Administración pública receptora de los registros.
+* **Competencia**: soluciones tradicionales manuales (cuadernos en papel y hojas de cálculo propias) y plataformas comerciales genéricas de gestión agrícola a nivel nacional, frente a las cuales destacamos por la sencillez, la accesibilidad y la adaptación al contexto canario.
+* **Proveedores**: proveedores de alojamiento web y servidores en la nube, registradores de dominios, servicios de mapas y geolocalización, herramientas de desarrollo de software y sistemas de copias de seguridad (respaldo de datos).
 
 ### Fuentes consultadas
 
