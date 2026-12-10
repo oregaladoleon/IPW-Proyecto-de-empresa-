@@ -279,29 +279,33 @@ Importes sin IGIC salvo que indiquéis lo contrario. Revisad que la financiació
 
 | Concepto | Importe (€) |
 | --- | ---: |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| **Total** | **0,00 €** |
+| Equipamiento informático (4 equipos de trabajo)| 3200,00|
+| Constitución de la empresa y trámites administrativos| 500,00|
+| Diseño de identidad corporativa y material promocional| 300,00|
+| Auditoría inicial de seguridad y accesibilidad| 800,00|
+| Campaña inicial de publicidad y captación de clientes| 600,00|
+| Formación y asesoramiento técnico en normativa agrícola| 600,00|
+| Fondo de maniobra y reserva para imprevistos| 6000,00|
+| **Total** | **12.000,00 €** |
 
 ### Financiación
 
 | Fuente (capital, préstamo, ayudas…) | Importe (€) |
 | --- | ---: |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| **Total** | **0,00 €** |
+| Aportación de capital por parte de los socios| 8000,00|
+| Microcrédito para emprendimiento| 4000,00|
+
+| **Total** | **12.000,00 €** |
 
 ### Justificación de la financiación (incluye opciones socialmente responsables)
+
+La financiación del proyecto se basa principalmente en las aportaciones económicas de los cuatro socios fundadores, lo que permite reducir el endeudamiento inicial y mantener la autonomía en la toma de decisiones.
+
+Para cubrir el importe restante se contempla la solicitud de un microcrédito destinado al emprendimiento, priorizando entidades financieras que incorporen criterios de responsabilidad social, sostenibilidad y transparencia, como las cooperativas de crédito o las entidades de banca ética.
+
+Asimismo, se estudiará la posibilidad de acceder a subvenciones públicas relacionadas con la digitalización del sector agrícola, el emprendimiento tecnológico y el desarrollo sostenible en Canarias.
+
+Estas posibles subvenciones no se incluyen en la financiación inicial, dado que su concesión no está garantizada. De esta forma, la viabilidad del proyecto no depende de la obtención de ayudas públicas.
 
 ## 11. Previsión económica del primer año
 
@@ -311,32 +315,44 @@ Estimación prudente y justificada.
 
 | Producto o servicio | Unidades | Precio (€) | Total (€) |
 | --- | ---: | ---: | ---: |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| **Total** | | | **0,00 €** |
+| Suscripción básica anual| 80| 60,00|4800,00€ |
+| Suscripción profesional anual| 30| 120,00| 3600,00 €|
+| Suscripción anual para entidades| 5| 600,00| 3000,00 €|
+| Formación y asistencia personalizada| 20| 75,00| 1500,00 €|
+| Digitalización y migración de registros existentes| 10| 150,00|1500,00 € |
+| **Total** | | | **14.400,00 €** |
 
 ### Gastos anuales
 
 | Concepto | Importe (€) |
 | --- | ---: |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| **Total** | **0,00 €** |
+| Servidores, alojamiento y copias de seguridad| 960,00|
+| Dominios, correo corporativo y servicios digitales|240,00|
+| Gestoría fiscal, laboral y contable| 1200,00|
+| Cotizaciones a la Seguridad Social de los socios (estimación condicionada a cuotas reducidas)|4800,00 |
+| Publicidad y captación de clientes|1200,00 |
+| Seguro de responsabilidad civil profesional| 400,00|
+| Amortización del equipamiento informático|800,00 |
+| Intereses del microcrédito (estimación)| 200,00|
+| **Total** | **9800,00 €** |
 
-**Resultado previsto (ingresos − gastos): 0,00 €**
+**Resultado previsto (ingresos − gastos):  4600,00 €** · margen 31.9 %
 
 Financiación − inversión: 0,00 €
 
 ### Hipótesis y supuestos de la previsión
+
+La previsión económica del primer año se ha realizado considerando una implantación progresiva de la aplicación en el sector agrícola de Canarias, comenzando por pequeñas y medianas explotaciones, cooperativas y asociaciones agrícolas.
+
+Se estima la captación de 115 clientes durante el primer ejercicio, mediante acciones comerciales directas, publicidad digital y colaboraciones con entidades vinculadas al sector primario.
+
+Los ingresos procederán principalmente de las suscripciones anuales, complementadas con servicios de formación, asistencia técnica y digitalización de registros existentes. Se presupone el cobro anticipado de las suscripciones; contablemente, los ingresos deberán imputarse al periodo durante el cual se presta el servicio.
+
+Durante el primer año, los socios asumirán las tareas de desarrollo, mantenimiento, administración y comercialización de la aplicación, sin establecer inicialmente salarios fijos. Esta situación se considera temporal y deberá revisarse conforme aumenten los ingresos de la empresa.
+
+Se priorizará el uso de tecnologías de código abierto, el teletrabajo y la contratación de infraestructura tecnológica escalable, de forma que los gastos puedan adaptarse al crecimiento de la demanda.
+
+No se han contemplado ingresos procedentes de subvenciones ni contratos con administraciones públicas, debido a la incertidumbre asociada a su obtención.
 
 ## 12. Sostenibilidad e impacto
 
@@ -344,11 +360,50 @@ Alinea el proyecto con la Agenda 2030 y con vuestro propósito.
 
 ### ODS con los que contribuimos (máx. 3) y cómo
 
+ODS 2. Hambre cero
+Contribuir al desarrollo de una agricultura más sostenible mediante herramientas que faciliten el control, la trazabilidad y el uso responsable de productos fitosanitarios, mejorando la gestión de las explotaciones agrícolas.
+
+ODS 9. Industria, innovación e infraestructura
+Impulsar la transformación digital del sector primario, facilitando el acceso de pequeñas y medianas explotaciones agrícolas a herramientas tecnológicas que mejoren su productividad y capacidad de gestión.
+
+ODS 12. Producción y consumo responsables
+Favorecer una gestión responsable de los productos fitosanitarios mediante el registro de las aplicaciones realizadas, facilitando su seguimiento y la detección de posibles usos inadecuados.
+
 ### Impacto social
+
+El proyecto pretende reducir la brecha digital existente en el sector agrícola, especialmente entre las personas de mayor edad y aquellas con menor experiencia en el uso de herramientas informáticas.
+
+Para ello, se desarrollará una aplicación con una interfaz sencilla, intuitiva y accesible, compatible con diferentes dispositivos y adaptada a las necesidades de los usuarios.
+
+Se establecerán precios asequibles para facilitar el acceso de los pequeños agricultores a la tecnología, evitando que la digitalización suponga una barrera económica.
+
+Asimismo, la aplicación permitirá reducir el tiempo dedicado a tareas administrativas, facilitando que los agricultores puedan dedicar una mayor parte de su jornada a la actividad productiva.
 
 ### Impacto ambiental y economía circular
 
+La digitalización de los cuadernos de campo permitirá reducir el consumo de papel y otros materiales asociados al registro y almacenamiento físico de documentación.
+
+El registro estructurado de los tratamientos fitosanitarios facilitará el análisis de los productos empleados, las cantidades utilizadas y la frecuencia de aplicación, favoreciendo una gestión más eficiente y responsable de estos recursos.
+
+Desde el punto de vista empresarial, se fomentará la economía circular mediante la adquisición de equipos informáticos reacondicionados cuando sea posible, la reparación de los dispositivos existentes y la correcta gestión de los residuos electrónicos.
+
+También se priorizará la contratación de proveedores de infraestructura tecnológica que dispongan de políticas de eficiencia energética y utilización de energías renovables.
+
+El desarrollo de la aplicación tendrá en cuenta la optimización del consumo de recursos informáticos, evitando el sobredimensionamiento innecesario de los servidores.
+
 ### Ética, gobernanza y tecnología responsable (datos, accesibilidad, IA)
+
+La empresa se compromete a desarrollar su actividad conforme a principios de transparencia, responsabilidad, privacidad y accesibilidad digital.
+
+Se garantizará el cumplimiento del Reglamento General de Protección de Datos (RGPD) y de la Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), aplicando medidas de seguridad como el cifrado de las comunicaciones, el control de acceso, las copias de seguridad y la gestión adecuada de los permisos de usuario.
+
+Los datos proporcionados por los agricultores no serán comercializados ni utilizados para finalidades distintas de las comunicadas y legitimadas.
+
+La aplicación se diseñará siguiendo las pautas de accesibilidad WCAG 2.2, con el objetivo de alcanzar el nivel AA, y teniendo en consideración los requisitos de accesibilidad establecidos en la Directiva (UE) 2019/882 cuando resulten aplicables.
+
+En caso de incorporar herramientas de inteligencia artificial, estas se utilizarán como apoyo a la gestión de la información, manteniendo la supervisión humana y evitando la toma automatizada de decisiones que puedan afectar negativamente a los usuarios o al medio ambiente.
+
+La gobernanza de la empresa se basará en la participación de los cuatro socios, la transparencia económica y la toma consensuada de decisiones.
 
 ## 13. Riesgos y plan de acción
 
