@@ -151,13 +151,85 @@ Cómo crea, entrega y captura valor la empresa (lienzo de modelo de negocio, con
 
 ### Propuesta de valor
 
+SolucionesNorte ofrece una herramienta digital que facilita la gestión y el registro de los tratamientos fitosanitarios de las explotaciones agrícolas.
+
+Nuestra propuesta de valor se basa en:
+
+- Simplificar el registro de los tratamientos fitosanitarios mediante formularios digitales.
+
+- Permitir consultar y organizar los registros de cada explotación.
+
+- Generar informes que faciliten la gestión documental.
+
+- Reducir el uso de documentos en papel.
+
+- Ofrecer una interfaz sencilla e intuitiva, especialmente pensada para usuarios con pocos conocimientos tecnológicos.
+
+- Facilitar el acceso a la información desde distintos dispositivos con conexión a Internet.
+
+Nuestro objetivo es ahorrar tiempo a los agricultores y facilitar el cumplimiento de sus obligaciones documentales.
+
 ### Canales y relación con la clientela
 
+Los principales canales para llegar a nuestros clientes serán:
+
+- Página web corporativa, donde se presentará la aplicación y sus funcionalidades.
+- Redes sociales, para dar a conocer el producto y compartir información de interés para el sector agrícola.
+- Contacto directo con agricultores y explotaciones agrícolas.
+- Colaboraciones con cooperativas agrícolas, asociaciones y entidades relacionadas con el sector.
+- Demostraciones del funcionamiento de la aplicación para posibles clientes.
+
+La relación con los clientes se basará en una atención personalizada, asistencia técnica y formación inicial para facilitar el aprendizaje de la herramienta.
+
+También se ofrecerá soporte mediante correo electrónico y un apartado de ayuda dentro de la aplicación.
 ### Fuentes de ingresos
+La principal fuente de ingresos será la contratación de suscripciones para utilizar la aplicación.
+
+Se plantean inicialmente las siguientes modalidades:
+
+- **Plan básico**: dirigido a pequeños agricultores, con las funcionalidades esenciales de registro y consulta.
+- **Plan profesional**: destinado a explotaciones con mayores necesidades de gestión, incluyendo informes y funcionalidades adicionales.
+- **Plan para entidades**: orientado a cooperativas o empresas que necesiten gestionar varias explotaciones.
+
+También se estudiará la posibilidad de ofrecer servicios adicionales de formación, configuración inicial y asistencia personalizada.
+
+Los precios definitivos se establecerán después de analizar el mercado y los costes de mantenimiento del servicio.
 
 ### Actividades, recursos y socios clave
 
+Las principales actividades de SolucionesNorte serán:
+
+- Diseño, desarrollo y mantenimiento de la aplicación web.
+- Gestión y almacenamiento seguro de la información.
+- Atención y soporte técnico a los clientes.
+- Actualización de la aplicación según las necesidades del sector y los cambios normativos.
+- Promoción y comercialización del servicio.
+
+Los recursos clave serán el equipo humano, los conocimientos tecnológicos, la infraestructura informática, los servidores y la propia aplicación.
+
+Como socios clave se buscarán colaboraciones con:
+
+- Cooperativas agrícolas.
+- Asociaciones de agricultores.
+- Profesionales y asesores del sector agrario.
+- Empresas proveedoras de alojamiento web y servicios tecnológicos.
+- Entidades relacionadas con la formación y digitalización del sector agrícola.
+
 ### Estructura de costes principales
+
+Los principales costes previstos para el funcionamiento de la empresa serán:
+
+- Desarrollo y mantenimiento de la aplicación.
+- Alojamiento web, servidores y bases de datos.
+- Dominio y certificados de seguridad.
+- Licencias de software y herramientas de trabajo, cuando sean necesarias.
+- Publicidad y acciones de marketing.
+- Gastos administrativos y de constitución de la empresa.
+- Asesoramiento legal, fiscal y contable.
+- Atención al cliente y formación.
+
+La empresa intentará mantener una estructura de costes reducida durante sus primeras etapas, priorizando los servicios tecnológicos necesarios para ofrecer una aplicación estable y segura.
+
 
 ## 6. Plan de marketing
 
