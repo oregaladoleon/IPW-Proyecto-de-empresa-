@@ -1,5 +1,4 @@
-=============================================================================
-	Procedimiento de actualización en local del repositorio y subida
+# Procedimiento de actualización en local del repositorio y subida
 
 
 ================================Paso 1=======================================
