@@ -275,7 +275,7 @@ Puestos, contratación y salud laboral.
 
 Importes sin IGIC salvo que indiquéis lo contrario. Revisad que la financiación cubra la inversión.
 
-### Inversión inicial
+### 10.1. Inversión inicial
 
 | Concepto | Importe (€) |
 | --- | ---: |
@@ -288,7 +288,7 @@ Importes sin IGIC salvo que indiquéis lo contrario. Revisad que la financiació
 | Fondo de maniobra y reserva para imprevistos| 6000,00|
 | **Total** | **12.000,00 €** |
 
-### Financiación
+### 10.2. Financiación
 
 | Fuente (capital, préstamo, ayudas…) | Importe (€) |
 | --- | ---: |
@@ -297,7 +297,7 @@ Importes sin IGIC salvo que indiquéis lo contrario. Revisad que la financiació
 
 | **Total** | **12.000,00 €** |
 
-### Justificación de la financiación (incluye opciones socialmente responsables)
+### 10.3. Justificación de la financiación (incluye opciones socialmente responsables)
 
 La financiación del proyecto se basa principalmente en las aportaciones económicas de los cuatro socios fundadores, lo que permite reducir el endeudamiento inicial y mantener la autonomía en la toma de decisiones.
 
@@ -311,7 +311,7 @@ Estas posibles subvenciones no se incluyen en la financiación inicial, dado que
 
 Estimación prudente y justificada.
 
-### Ingresos
+### 11.1. Ingresos
 
 | Producto o servicio | Unidades | Precio (€) | Total (€) |
 | --- | ---: | ---: | ---: |
@@ -322,7 +322,7 @@ Estimación prudente y justificada.
 | Digitalización y migración de registros existentes| 10| 150,00|1500,00 € |
 | **Total** | | | **14.400,00 €** |
 
-### Gastos anuales
+### 11.2. Gastos anuales
 
 | Concepto | Importe (€) |
 | --- | ---: |
@@ -340,7 +340,7 @@ Estimación prudente y justificada.
 
 Financiación − inversión: 0,00 €
 
-### Hipótesis y supuestos de la previsión
+### 11.3. Hipótesis y supuestos de la previsión
 
 La previsión económica del primer año se ha realizado considerando una implantación progresiva de la aplicación en el sector agrícola de Canarias, comenzando por pequeñas y medianas explotaciones, cooperativas y asociaciones agrícolas.
 
@@ -358,7 +358,7 @@ No se han contemplado ingresos procedentes de subvenciones ni contratos con admi
 
 Alinea el proyecto con la Agenda 2030 y con vuestro propósito.
 
-### ODS con los que contribuimos (máx. 3) y cómo
+### 12.1. ODS con los que contribuimos (máx. 3) y cómo
 
 ODS 2. Hambre cero
 Contribuir al desarrollo de una agricultura más sostenible mediante herramientas que faciliten el control, la trazabilidad y el uso responsable de productos fitosanitarios, mejorando la gestión de las explotaciones agrícolas.
@@ -369,7 +369,7 @@ Impulsar la transformación digital del sector primario, facilitando el acceso d
 ODS 12. Producción y consumo responsables
 Favorecer una gestión responsable de los productos fitosanitarios mediante el registro de las aplicaciones realizadas, facilitando su seguimiento y la detección de posibles usos inadecuados.
 
-### Impacto social
+### 12.2. Impacto social
 
 El proyecto pretende reducir la brecha digital existente en el sector agrícola, especialmente entre las personas de mayor edad y aquellas con menor experiencia en el uso de herramientas informáticas.
 
@@ -379,7 +379,7 @@ Se establecerán precios asequibles para facilitar el acceso de los pequeños ag
 
 Asimismo, la aplicación permitirá reducir el tiempo dedicado a tareas administrativas, facilitando que los agricultores puedan dedicar una mayor parte de su jornada a la actividad productiva.
 
-### Impacto ambiental y economía circular
+### 12.3. Impacto ambiental y economía circular
 
 La digitalización de los cuadernos de campo permitirá reducir el consumo de papel y otros materiales asociados al registro y almacenamiento físico de documentación.
 
@@ -391,7 +391,7 @@ También se priorizará la contratación de proveedores de infraestructura tecno
 
 El desarrollo de la aplicación tendrá en cuenta la optimización del consumo de recursos informáticos, evitando el sobredimensionamiento innecesario de los servidores.
 
-### Ética, gobernanza y tecnología responsable (datos, accesibilidad, IA)
+### 12.4. Ética, gobernanza y tecnología responsable (datos, accesibilidad, IA)
 
 La empresa se compromete a desarrollar su actividad conforme a principios de transparencia, responsabilidad, privacidad y accesibilidad digital.
 
