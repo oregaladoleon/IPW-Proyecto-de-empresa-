@@ -294,7 +294,6 @@ Importes sin IGIC salvo que indiquéis lo contrario. Revisad que la financiació
 | --- | ---: |
 | Aportación de capital por parte de los socios| 8000,00|
 | Microcrédito para emprendimiento| 4000,00|
-
 | **Total** | **12.000,00 €** |
 
 ### 10.3. Justificación de la financiación (incluye opciones socialmente responsables)
