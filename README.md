@@ -8,48 +8,48 @@ SolucionesNorte
 
 ## 1. Equipo y organización
 
-### Nombre del proyecto
+### 1.1. Nombre del proyecto
 
 Cuaderno de campo digital
 
-### Nombre provisional de la empresa o marca
+### 1.2. Nombre provisional de la empresa
 
  SolucionesNorte Coop.
 
-### Miembros y rol de cada persona
+### 1.3. Miembros y rol de cada persona
 
 - Pablo Abad Gil - Responsable de Márketing
 - Óscar Oramas Falcón - Responsable de Recursos Humanos
 - Óscar Pérez Fuentes - Vicepresidente Ejecutivo
 - Oscar Regalado León - Presidente Ejecutivo
 
-### Herramientas y canales de trabajo
+### 1.4. Herramientas y canales de trabajo
 
 Google Drive, repositorio para el trabajo colaborativo en GitHub.
 
-### Cómo tomamos decisiones y resolvemos desacuerdos
+### 1.5. Cómo tomamos decisiones y resolvemos desacuerdos
 
 Se realizan propuestas individuales, estas se analizan por cada integrante del grupo y se debaten en las sesiones presenciales de los jueves. En el caso de que algún integrante no pueda completar su tarea a tiempo, se propone que se debe comunicar con antelación a la reunión presencial de los jueves con el fín de la reasignación de dicha actividad.
 
 ## 2. Idea, necesidad y propósito
 
-### Necesidad detectada (persona, necesidad y por qué importa)
+### 2.1. Necesidad detectada (persona, necesidad y por qué importa)
 
 Registro de la gestión de la explotación en referencia al cuaderno de campo de uso de fitosanitarios en fincas agrícolas de una determinada entidad.
 
-### Reto: «¿Cómo podríamos…?»
+### 2.2. Reto: <!--«¿Cómo podríamos…?»-->
 
-Nos planteamos cómo digitalizar estos registros de una manera cómodo, ágil y segura. Que permita su registro en una base de datos que permita consultas y elaboración de informes.
+Nos planteamos cómo digitalizar estos registros de una manera cómoda, ágil y segura. Que permita su registro en una base de datos que permita consultas y elaboración de informes.
 
-### Solución propuesta y qué la hace distinta
+### 2.3. Solución propuesta y qué la hace distinta
 
 Creación de una aplicación web que a través de formulario permita el registro por parte del usuario de los datos necesarios para el control y gestión del uso de fitosanitarios.
 
-### Propósito ético y sostenible en una frase
+### 2.4. Propósito ético y sostenible en una frase
 
-Cumplir con la Directiva europea de accesibilidad, (UE) 2019/882.
+Facilitar una gestión agrícola transparente y accesible que proteja el medio ambiente y acompañe a los productores locales en su adaptación digital.
 
-### Indicadores de impacto (1–2)
+### 2.5. Indicadores de impacto (1–2)
 
 Planteamos los siguientes indicadores a medir y controlar:
 
@@ -57,7 +57,7 @@ Planteamos los siguientes indicadores a medir y controlar:
 
 * **Trazabilidad**: planteamos controlar el parámetro de **porcentaje de explotaciones con trazabilidad digital verificable**.
 
-### Valores del equipo
+### 2.6. Valores del equipo
 
 Nuestros objetivos se encaminan hacia los siguientes valores:
 
@@ -65,7 +65,7 @@ Nuestros objetivos se encaminan hacia los siguientes valores:
 
 * **Seguridad y privacidad**: proteger los datos de la explotación y de los usuarios de acuerdo al (Reglamento General de Protección de Datos) en adelante RGPD.
 
-* **Utilidad práctica y estandarización de la información: se pretende agilizar la burocracia y facilitar la obtención de informes fiables, estandarizados y rápidos. 
+* **Utilidad práctica y estandarización de la información**: se pretende agilizar la burocracia y facilitar la obtención de informes fiables, estandarizados y rápidos. 
 
 * **Compromiso social con la cultura Canaria**: contribuir a la renovación del sector primario en Tenerife.
 
@@ -73,13 +73,13 @@ Nuestros objetivos se encaminan hacia los siguientes valores:
 
 <!--Entorno general (político, económico, sociocultural, tecnológico, ecológico, legal) y específico (clientela, competencia, proveedores). Cita las fuentes (ISTAC, INE, etc.).-->
 
-### Observaciones realizadas (lugar, fecha, hechos)
+### 3.1. Observaciones realizadas (lugar, fecha, hechos)
 
 * **Norte de Tenerife (fincas agrícolas y Agencias de Extensión Agraria), noviembre de 2026**: Se constata que gran parte de los pequeños y medianos agricultores siguen anotando los tratamientos fitosanitarios en cuadernos en papel o en hojas sueltas, lo que dificulta la lectura, provoca pérdida de datos y complica la entrega de información ante inspecciones.
 
 * **Entorno de asesoramiento técnico (Tenerife), noviembre de 2026**: Los asesores técnicos invierten un tiempo elevado en transcribir y ordenar registros manuales de distintas explotaciones para generar informes válidos para la Administración.
 
-### Mapa de agentes: quién es, tipo, poder e interés
+### 3.2. Mapa de agentes: quién es, tipo, poder e interés
 
 - Clientes: Agricultores, asesores técnicos que gestionan cuadernos de campo, Administración. Presentan un interés alto e influencia alta.  
 
@@ -104,7 +104,7 @@ Nuestros objetivos se encaminan hacia los siguientes valores:
 
 - Financiación: entidades bancarias locales (Cajasiete, CaixaBank), líneas de apoyo público al emprendimiento y economía social (Servicio Canario de Empleo, Cabildo de Tenerife) y capital propio de los socios cooperativistas. Presentan un interés medio y un poder alto en la fase inicial de puesta en marcha.
 
-### Entorno general: factores que afectan al proyecto
+### 3.3. Entorno general: factores que afectan al proyecto
 * **Políticos**: impulso institucional a la digitalización del sector primario y a la modernización de la gestión agraria desde las administraciones autonómicas y europeas (PAC y cuaderno digital de explotación).
 
 * **Socioculturales**: Envejecimiento de la población y personas mayores con dificultades con la administración electrónica.
@@ -117,13 +117,19 @@ Nuestros objetivos se encaminan hacia los siguientes valores:
 
 * **Ecológicos**: control responsbale de fitosanitarios para reducir riesgos ambientales y mejorar la trazabilidad.
 
-### Entorno específico: clientela, competencia, proveedores
+### 3.4. Entorno específico: clientela, competencia, proveedores
 
 * **Clientela**: principalmente agricultores y titulares de explotaciones agrícolas que aplican fitosanitarios, asesores técnicos que gestionan cuadernos de campo de terceros y, de forma indirecta, la Administración pública receptora de los registros.
 * **Competencia**: soluciones tradicionales manuales (cuadernos en papel y hojas de cálculo propias) y plataformas comerciales genéricas de gestión agrícola a nivel nacional, frente a las cuales destacamos por la sencillez, la accesibilidad y la adaptación al contexto canario.
 * **Proveedores**: proveedores de alojamiento web y servidores en la nube, registradores de dominios, servicios de mapas y geolocalización, herramientas de desarrollo de software y sistemas de copias de seguridad (respaldo de datos).
 
-### Fuentes consultadas
+### 3.5. Fuentes consultadas
+
+- Instituto Canario de Estadística (ISTAC) – Estadísticas agrarias y de población de Canarias.
+- Instituto Nacional de Estadística (INE) – Censo Agrario y datos demográficos.
+- Ministerio de Agricultura, Pesca y Alimentación (MAPA) – Registro Oficial de Productos Fitosanitarios y normativa del Cuaderno de Explotación.
+- Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria del Gobierno de Canarias.
+- Diario Oficial de la Unión Europea – Directiva (UE) 2019/882 sobre requisitos de accesibilidad y RGPD.
 
 ## 4. Mercado y validación
 
