@@ -231,26 +231,100 @@ La empresa intentará mantener una estructura de costes reducida durante sus pri
 
 ## 6. Plan de marketing
 
+### 6.1. Marca e identidad
+
+- **Nombre comercial del producto:** Cuaderno de campo digital, respaldado por la marca corporativa SolucionesNorte.
+
+- **Identidad visual:** Se empleará una paleta de colores vinculada al entorno agrícola y tecnológico de Canarias:
+  - Verde hoja: representa la agricultura y la sostenibilidad.
+  - Azul Atlántico: transmite confianza tecnológica y limpieza.
+  - Blanco: aporta claridad y facilita la legibilidad.
+
+  La tipografía será sans-serif, de gran tamaño y alto contraste, para garantizar la accesibilidad a personas mayores o con poca experiencia digital.
+
+- **Posicionamiento y propuesta de valor:** Frente a programas complejos diseñados para grandes empresas peninsulares, nos posicionamos como una herramienta sencilla, accesible y cercana, adaptada a los cultivos y normativas de Tenerife.
+
+- **Eslogan:** *"Tu explotación al día, sin papeles ni complicaciones."*
+
+### 6.2. Política de precios
+
+Se seguirá una estrategia de precios basados en el valor y en un modelo de suscripción escalonada (SaaS). Los precios serán competitivos, sin incluir IGIC, y estarán pensados para reducir la barrera de entrada de los pequeños productores.
+
+Además, se ofrecerá un primer mes de prueba gratuito y sin compromiso.
+
+| Plan | Público objetivo | Funcionalidades incluidas | Precio mensual | Precio anual (2 meses gratis) |
+|---|---|---|---|---|
+| **Plan Básico** | Pequeños agricultores (1 explotación) | Registro de tratamientos fitosanitarios, consulta del historial y descarga de informes estándar en PDF. | 9,90 € | 99,00 € |
+| **Plan Profesional** | Explotaciones medianas o con varios cultivos | Todo lo incluido en el Plan Básico, además de alertas de plazos de seguridad, gestión de inventario de productos y soporte prioritario. | 19,90 € | 199,00 € |
+| **Plan Entidades** | Cooperativas, asesorías técnicas y asociaciones | Gestión de hasta 25 fincas, panel de control para técnicos, exportación masiva y formación inicial incluida. | 49,90 € | 499,00 € |
+
+### Servicios adicionales
+
+Se ofrecerá un paquete opcional de puesta en marcha y carga inicial de datos por un pago único de 35,00 €, destinado a aquellos usuarios que prefieran delegar la configuración inicial.
+
+### 6.3. Comunicación y promoción
+
+Dado el perfil del público objetivo, formado principalmente por agricultores del norte de Tenerife y técnicos agrarios, se combinarán acciones digitales con presencia física en el territorio.
+
+- **Marketing directo y demostraciones presenciales:** Se realizarán talleres prácticos y demostraciones en cooperativas agrícolas, mercadillos del agricultor (como los de Tacoronte, Tegueste o La Orotava) y en colaboración con las Agencias de Extensión Agraria del Cabildo de Tenerife.
+
+- **Presencia digital y contenidos útiles:** Se creará una página web sencilla y clara, acompañada de vídeos tutoriales breves (de menos de dos minutos) y perfiles en Facebook e Instagram. Estos canales servirán para compartir avisos fitosanitarios locales y novedades normativas.
+
+- **Marketing de recomendación ("Trae a un vecino"):** Se ofrecerá un mes gratuito de suscripción tanto al cliente actual como al nuevo agricultor que se registre mediante una recomendación directa.
+
+- **Material impreso de apoyo:** Se distribuirán folletos con letra grande y guías visuales paso a paso en comercios de suministros agrícolas y ferreterías rurales de la zona norte.
+
+### 6.4. Distribución y venta
+
+Al tratarse de una aplicación web en la nube (Software como Servicio o SaaS), el modelo de distribución será directo y multicanal.
+
+- **Canal online (autoservicio):** Los clientes podrán contratar el servicio y registrarse inmediatamente a través de la página web oficial, que contará con una pasarela de pago segura mediante tarjeta bancaria o domiciliación.
+
+- **Venta asistida y presencial:** El equipo comercial o de soporte ofrecerá ayuda durante las visitas a fincas y las reuniones con cooperativas, facilitando el proceso de registro a los usuarios con menor competencia digital.
+
+- **Acuerdos con prescriptores (canal B2B2C):** Se establecerán alianzas con asesorías técnicas agrícolas y cooperativas para que recomienden la herramienta o la incluyan dentro de los servicios que ya ofrecen a sus socios.
 Aplica las estrategias de marketing de la unidad correspondiente.
 
-### Marca e identidad
-
-### Política de precios
-
-### Comunicación y promoción
-
-### Distribución y venta
 
 ## 7. Forma jurídica y trámites
 
-Justifica la forma jurídica (autónomo, SL, cooperativa, sociedad laboral…) y los trámites de constitución y puesta en marcha. Orientación: [PAE electrónico](https://paeelectronico.es/), [AEAT](https://sede.agenciatributaria.gob.es/).
+### 7.1. Forma jurídica elegida y por qué
 
-### Forma jurídica elegida y por qué
+La forma jurídica elegida es la **Sociedad Cooperativa de Trabajo Asociado**, bajo la denominación provisional **SolucionesNorte Coop.**, regulada en el ámbito autonómico por la Ley 4/2022, de 31 de octubre, de Sociedades Cooperativas de Canarias (y supletoriamente por la Ley 27/1999 estatal).
 
-### Trámites y organismos (qué, dónde, plazo)
+### Justificación de la elección
 
-### Obligaciones fiscales y contables
+- **Coherencia con los valores y el sector:** La economía social encaja directamente con nuestro propósito ético, nuestro compromiso con el sector primario canario y nuestra estructura interna de toma de decisiones democrática entre los cuatro socios promotores.
 
+- **Número de socios y responsabilidad:** Cumple con el mínimo legal de socios trabajadores exigido en Canarias y limita la responsabilidad patrimonial de cada integrante al capital aportado (8.000,00 € en total, es decir, 2.000,00 € por socio).
+
+- **Ventajas fiscales y de financiación:** Como cooperativa fiscalmente protegida, disfruta de bonificaciones en el Impuesto sobre Sociedades (tipo reducido del 20 % para resultados cooperativos), exenciones en el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados (ITP y AJD) en su constitución, y acceso prioritario a subvenciones de economía social del Servicio Canario de Empleo (SCE) y el Cabildo de Tenerife.
+
+### 7.2. Trámites y organismos (qué, dónde y plazo)
+
+La constitución y puesta en marcha se tramitará de forma telemática mediante el Documento Único Electrónico (DUE), a través de un Punto de Atención al Emprendimiento (PAE) o el PAE Virtual del sistema CIRCE, siguiendo esta secuencia:
+
+| Orden | Trámite | Organismo | Plazo / Momento |
+|---|---|---|---|
+| 1 | Certificación negativa de denominación social (acreditar que "SolucionesNorte Coop." no existe). | Registro de Sociedades Cooperativas de Canarias (Gobierno de Canarias) y Registro de Cooperativas Estatal. | Previo a la firma de escritura (validez de 6 meses). |
+| 2 | Apertura de cuenta bancaria y desembolso del capital social (certificado de ingreso de los 8.000,00 €). | Entidad bancaria local (ej. Cajasiete). | Previo al otorgamiento de escritura pública. |
+| 3 | Redacción de Estatutos Sociales y Asamblea Constituyente. | Acuerdo interno de los 4 socios fundadores. | Previo a la firma ante notario. |
+| 4 | Otorgamiento de Escritura Pública de Constitución. | Notaría (coordinada vía sistema CIRCE). | Tras reunir la certificación negativa y el certificado bancario. |
+| 5 | Solicitud del NIF provisional y liquidación del ITP/AJD (exento para cooperativas). | Agencia Estatal de Administración Tributaria (AEAT) y Agencia Tributaria Canaria (ATC). | Inmediato tras la escritura (vía DUE/CIRCE). |
+| 6 | Inscripción de la sociedad en el Registro de Cooperativas (adquisición de personalidad jurídica). | Registro de Sociedades Cooperativas de Canarias (Consejería de Economía, Industria, Comercio y Autónomos). | Máximo 2 meses desde el otorgamiento de la escritura. |
+| 7 | Alta censal en el IAE y obligaciones fiscales (Modelo 036 estatal y Modelo 400 en Canarias) y NIF definitivo. | AEAT y Agencia Tributaria Canaria (ATC). | Antes del inicio efectivo de la actividad económica. |
+| 8 | Alta de la empresa y de los 4 socios trabajadores en la Seguridad Social (opción por Régimen General o RETA según estatutos). | Tesorería General de la Seguridad Social (TGSS). | Antes del inicio de la actividad laboral. |
+| 9 | Comunicación de apertura de centro de trabajo (si se dispone de local u oficina física) y adquisición/legalización de libros societarios. | Dirección General de Trabajo del Gobierno de Canarias y Registro de Cooperativas. | Dentro de los 30 días siguientes al inicio de actividad. |
+
+### 7.3. Obligaciones fiscales y contables
+
+Al operar desde Tenerife (Canarias), la cooperativa estará sujeta tanto a la normativa tributaria estatal como al Régimen Económico y Fiscal (REF) de Canarias.
+
+### Obligaciones fiscales
+
+- **IGIC (Impuesto General Indirecto Canario):** En lugar del IVA peninsular, aplicaremos el IGIC general vigente (7 %) en nuestras facturas a clientes canarios, presentando autoliquidaciones trimestrales (Modelo 420) y el resumen anual (Modelo 425) ante la Agencia Tributaria Canaria (ATC).
+
+- **Impuesto sobre Sociedades (IS):** Se realizará la tributación anual mediante el Modelo 200 ante la AEAT, aplicando el régimen fiscal especial de cooperativas (Ley 20/1990), con un tipo impositivo reducido del 20 % sobre los resultados cooperativos y deducciones específicas de Canarias.
 ## 8. Particularidades de Canarias
 
 Valorad qué se aplica a vuestro proyecto: IGIC, Reserva para Inversiones (RIC), Zona Especial Canaria (ZEC), deducciones y ayudas. Comprobad requisitos vigentes en la [web de tributos del Gobierno de Canarias](https://www.gobiernodecanarias.org/tributos/) y en el [REF (Ley 19/1994)](https://www.boe.es/eli/es/l/1994/07/06/19).
