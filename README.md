@@ -133,17 +133,43 @@ Nuestros objetivos se encaminan hacia los siguientes valores:
 
 ## 4. Mercado y validación
 
-Quién comprará o usará el producto y qué evidencia tenéis.
+<!--Quién comprará o usará el producto y qué evidencia tenéis.-->
 
-### Segmento de clientela
+### 4.1. Segmento de clientela
 
-### Tamaño estimado del mercado y fuente de datos
+Nuestro público objetivo se divide en dos segmentos principales en Tenerife:
 
-### Competencia directa e indirecta y vuestra diferencia
+1. **Pequeños y medianos agricultores**: titulares de explotaciones agrícolas como pueden ser fincas familiares, plataneras, viñedos, frutales, etc. que necesitan cumplir con el registro obligatorio de fitosanitarios de forma rápida, sin complicaciones técnicas y desde el móvil o el ordenador.
 
-### Entrevistas o pruebas realizadas y qué habéis aprendido
+2. **Asesores técnicos y cooperativas agrarias**: profesionales que gestionan los cuadernos de campo de múltiples agricultores y requieren centralizar datos, evitar errores en campos obligatorios y exportar informes estandarizados.
 
-### Prototipo y solución tecnológica: enlace, tecnologías y cómo cuidáis la accesibilidad y la privacidad
+### 4.2. Tamaño estimado del mercado y fuente de datos
+
+El mercado inicial se centra en la isla de Tenerife. Según los datos del Censo Agrario (INE) y las estadísticas del sector primario del ISTAC, existen miles de explotaciones agrícolas activas en el archipiélago sujetas al control de sanidad vegetal y al uso regulado de fitosanitarios.
+
+<!--Falta añadir número exacto-->
+
+### 4.3. Competencia directa e indirecta y vuestra diferencia
+
+- **Competencia indirecta**: cuadernos en papel, libretas de campo y hojas de cálculo elaboradas por los propios agricultores o asesores. Es el método mayoritario actual, pero propenso a pérdidas, tachaduras y errores de formato.
+
+- **Competencia directa**: aplicaciones comerciales de gestión agronómica a nivel nacional(cuadernos digitales de pago orientados a grandes fincas). Por ejemplo el aplicativo oSIGris.
+
+- **Nuestra diferencia**: interfaz minimalista y accesible (cumpliendo la Directiva UE 2019/882), formularios guiados que previenen errores antes de guardar el registro, enfoque local adaptado a la realidad agrícola canaria y generación directa de informes listos para inspección.
+
+### 4.4. Entrevistas o pruebas realizadas y qué habéis aprendido
+
+
+
+### 4.5. Prototipo y solución tecnológica: enlace, tecnologías y cómo cuidáis la accesibilidad y la privacidad
+
+- **Enlace al prototipo / repositorio**: `[Insertar enlace al repositorio de GitHub o URL de despliegue del prototipo]`
+
+- **Tecnologías utilizadas**: aplicación web desarrollada con HTML5 semántico, CSS3 y JavaScript en el frontend, respaldada por un backend con base de datos relacional para garantizar la integridad y trazabilidad de los registros `[ajustar si usáis Python/Django, FastAPI, PHP, Node.js, PostgreSQL/MySQL, etc., según lo que hayáis acordado en el equipo]`.
+
+- **Accesibilidad**: aplicación de los criterios de la Directiva (UE) 2019/882 y pautas WCAG (contraste adecuado de colores, tipografía legible, etiquetas claras en todos los formularios, navegación sencilla por teclado y textos comprensibles para personas con menor experiencia digital).
+
+- **Privacidad y seguridad (RGPD)**: recogida mínima de datos estrictamente necesarios, acceso autenticado por usuario, separación lógica de los datos de cada explotación y almacenamiento seguro mediante cifrado de contraseñas y copias de seguridad periódicas.
 
 ## 5. Modelo de negocio
 
