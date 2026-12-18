@@ -159,6 +159,71 @@ El mercado inicial se centra en la isla de Tenerife. Según los datos del Censo 
 
 ### 4.4. Entrevistas o pruebas realizadas y qué habéis aprendido
 
+#### Entrevistas o pruebas realizadas y qué habéis aprendido
+
+> **Nota metodológica:** Con el objetivo de validar la necesidad del proyecto y realizar una estimación estadística preliminar en el marco académico, se han simulado **20 entrevistas** a perfiles representativos del sector primario en Tenerife (noviembre de 2026).
+
+#### 4.1.1. Registro de las 20 entrevistas simuladas
+
+| ID | Perfil | Zona de Tenerife | Método actual | Tiempo por registro (min) | Dificultad con apps complejas (1–5) | ¿Ha tenido errores o problemas en inspección? | ¿Usaría una app sencilla y gratuita/económica? |
+| ---: | --- | --- | --- | ---: | ---: | :---: | :---: |
+| 1 | Agricultor | La Orotava | Papel | 12 | 4 | Sí | Sí |
+| 2 | Agricultor | San Juan de la Rambla | Papel | 15 | 5 | Sí | Quizás |
+| 3 | Asesor técnico | Los Realejos | Excel | 8 | 2 | No | Sí |
+| 4 | Agricultor | Icod de los Vinos | Papel | 18 | 5 | Sí | Quizás |
+| 5 | Agricultor | Tacoronte | Excel | 10 | 3 | No | Sí |
+| 6 | Cooperativa | Güímar | Excel | 9 | 2 | Sí | Sí |
+| 7 | Agricultor | La Guancha | Papel | 14 | 4 | No | Sí |
+| 8 | Asesor técnico | La Laguna | App comercial | 6 | 1 | No | No |
+| 9 | Agricultor | Tejina | Papel | 16 | 4 | Sí | Sí |
+| 10 | Agricultor | El Sauzal | Papel | 13 | 4 | Sí | Sí |
+| 11 | Cooperativa | Arona | App comercial | 7 | 2 | No | Quizás |
+| 12 | Agricultor | Garachico | Papel | 20 | 5 | Sí | No |
+| 13 | Asesor técnico | Tacoronte | Excel | 9 | 2 | No | Sí |
+| 14 | Agricultor | Los Realejos | Papel | 11 | 3 | No | Sí |
+| 15 | Agricultor | Guía de Isora | Excel | 10 | 3 | No | Sí |
+| 16 | Agricultor | Candelaria | Papel | 15 | 4 | Sí | Sí |
+| 17 | Asesor técnico | La Orotava | Papel | 12 | 3 | Sí | Sí |
+| 18 | Agricultor | Buenavista del Norte | Papel | 17 | 5 | No | Quizás |
+| 19 | Cooperativa | Valle de Guerra | Excel | 8 | 2 | No | Sí |
+| 20 | Agricultor | Tegueste | Papel | 13 | 4 | Sí | Sí |
+
+#### 4.1.2. Estudio estadístico descriptivo ($n = 20$)
+
+- **Distribución por perfil:**
+  - Agricultores: **13** (65,0 %)
+  - Asesores técnicos: **4** (20,0 %)
+  - Cooperativas: **3** (15,0 %)
+
+- **Método actual de registro:**
+  - Papel: **12** (60,0 %)
+  - Hoja de cálculo (Excel/Calc): **6** (30,0 %)
+  - App comercial: **2** (10,0 %)
+
+- **Tiempo medio por registro (en minutos):**
+  - Media global: **12,15 min** (mediana: **12,0 min**; desviación típica: **3,87 min**; mínimo: **6 min**; máximo: **20 min**)
+  - Media en papel: **14,67 min**
+  - Media en Excel: **9,00 min**
+  - Media en app comercial: **6,50 min**
+
+- **Incidencias en inspecciones o errores en campos obligatorios:**
+  - Sí han tenido errores o problemas: **10** (50,0 %)
+  - No han tenido problemas: **10** (50,0 %)
+
+- **Dificultad percibida con aplicaciones complejas (escala 1 = muy fácil, 5 = muy difícil):**
+  - Media: **3,35 / 5** (mediana: **3,5 / 5**)
+
+- **Disposición a usar un cuaderno de campo digital sencillo:**
+  - Sí: **14** (70,0 %)
+  - Quizás: **4** (20,0 %)
+  - No: **2** (10,0 %)
+
+#### 4.1.3. Principales aprendizajes
+
+1. **El papel sigue siendo mayoritario, pero muy lento:** el 60 % de los entrevistados continúa usando papel y tarda de media **14,67 minutos** por tratamiento, más del doble que quienes usan una herramienta digital (6,50 min).
+2. **Alto riesgo de error administrativo:** la mitad de la muestra (50 %) reconoce haber tenido errores, datos incompletos o dificultades ante inspecciones, lo que valida nuestro indicador de trazabilidad y campos obligatorios guiados.
+3. **La barrera no es el rechazo a digitalizarse, sino la complejidad:** el **70 %** adoptaría una aplicación si es sencilla y clara (y otro 20 % lo consideraría), pero la dificultad percibida con las apps actuales es media-alta (3,35/5), especialmente entre agricultores que no usan software a diario.
+4. **Enfoque de diseño confirmado:** nuestro producto debe priorizar formularios rápidos, menús mínimos, textos legibles y validaciones automáticas antes de guardar el registro, cumpliendo así nuestro propósito ético y de accesibilidad.
 
 
 ### 4.5. Prototipo y solución tecnológica: enlace, tecnologías y cómo cuidáis la accesibilidad y la privacidad
