@@ -1,0 +1,28 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Informe de tratamientos{% endblock %}
+{% block contenido %}
+<h1 class="no-imprimir">Informes</h1>
+<form class="filtros no-imprimir" method="get">
+  <div class="campo"><label for="desde">Desde</label><input type="date" id="desde" name="desde" value="{{ desde|date:'Y-m-d' }}"></div>
+  <div class="campo"><label for="hasta">Hasta</label><input type="date" id="hasta" name="hasta" value="{{ hasta|date:'Y-m-d' }}"></div>
+  <div class="campo"><label for="finca">Finca</label><select id="finca" name="finca"><option value="">Todas</option>{% for f in fincas %}{% with id=f.id|stringformat:"d" %}<option value="{{ id }}"{% if id == finca_sel %} selected{% endif %}>{{ f.nombre }}</option>{% endwith %}{% endfor %}</select></div>
+  <button class="boton boton-claro">Actualizar informe</button>
+</form>
+<p class="acciones no-imprimir">
+  <button type="button" class="boton" data-imprimir hidden>Imprimir o guardar en PDF</button>
+  <a class="boton boton-claro" href="{% url 'cuaderno:csv' %}?desde={{ desde|date:'Y-m-d' }}&amp;hasta={{ hasta|date:'Y-m-d' }}&amp;finca={{ finca_sel|urlencode }}">Descargar para Excel (CSV)</a>
+</p>
+{% if incompletos %}<p class="mensaje mensaje-falta no-imprimir">{% if incompletos == 1 %}Hay 1 registro{% else %}Hay {{ incompletos }} registros{% endif %} con datos por completar. <a href="{% url 'cuaderno:tratamientos' %}?estado=incompleto">Revisar antes de imprimir</a></p>{% endif %}
+<article class="documento">
+  <header><h2>Registro de tratamientos fitosanitarios</h2><p>Del {{ desde|date:"j \d\e F \d\e Y" }} al {{ hasta|date:"j \d\e F \d\e Y" }}</p></header>
+  <dl class="datos datos-linea">
+    <div><dt>Explotación</dt><dd>{{ explotacion.nombre }}</dd></div><div><dt>Titular</dt><dd>{{ explotacion.titular }}</dd></div>
+    <div><dt>Nº ROPO</dt><dd>{{ explotacion.ropo }}</dd></div><div><dt>Municipio</dt><dd>{{ explotacion.municipio }}</dd></div>
+  </dl>
+  {% if tratamientos %}<div class="desliza" tabindex="0" role="region" aria-label="Tabla del informe"><table class="tabla tabla-informe">
+    <thead><tr><th scope="col">Fecha</th><th scope="col">Finca y parcela</th><th scope="col">Cultivo</th><th scope="col">Sup. (ha)</th><th scope="col">Plaga</th><th scope="col">Producto y registro</th><th scope="col">Dosis</th><th scope="col">Cosecha desde</th><th scope="col">Aplicador y ROPO</th><th scope="col">Equipo</th><th scope="col">Eficacia</th></tr></thead>
+    <tbody>{% for t in tratamientos %}<tr><td class="nowrap">{{ t.fecha|date:"d/m/Y" }}</td><td>{{ t.finca.nombre }}, {{ t.parcela.nombre|lower }}</td><td>{{ t.parcela.cultivo }}</td><td>{{ t.superficie }}</td><td>{{ t.plaga }}</td><td>{{ t.producto.nombre }}<small>{{ t.producto.registro }}</small></td><td>{{ t.dosis }} {{ t.producto.unidad }}/ha</td><td class="nowrap">{{ t.fin_plazo|date:"d/m/Y" }}</td><td>{{ t.aplicador }}<small>{{ t.ropo|default:"Sin anotar" }}</small></td><td>{{ t.equipo|default:"Sin anotar" }}</td><td>{{ t.eficacia|default:"Sin valorar" }}</td></tr>{% endfor %}</tbody>
+  </table></div>{% else %}<p class="vacio">No hay tratamientos entre esas fechas. Amplía el periodo para ver registros.</p>{% endif %}
+  <footer>Generado el {{ hoy|date:"j \d\e F \d\e Y" }} con Cuaderno de campo digital. Documento de demostración con datos ficticios.</footer>
+</article>
+{% endblock %}

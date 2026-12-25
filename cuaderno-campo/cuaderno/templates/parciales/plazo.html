@@ -1,0 +1,10 @@
+{# Plazo de seguridad: una casilla por día. Recibe «t». #}
+<div class="plazo{% if t.en_plazo %} plazo-activo{% endif %}">
+  <p class="plazo-texto">
+    {% if t.en_plazo %}<strong>No cosechar todavía.</strong>
+    Faltan {{ t.dias_restantes }} día{{ t.dias_restantes|pluralize }}: se puede desde el {{ t.fin_plazo|date:"j \d\e F" }}.
+    {% elif t.producto.plazo %}<strong>Plazo cumplido.</strong> Se puede cosechar desde el {{ t.fin_plazo|date:"j \d\e F \d\e Y" }}.
+    {% else %}<strong>Sin plazo de seguridad.</strong> Se puede cosechar.{% endif %}
+  </p>
+  {% if t.casillas %}<div class="casillas" aria-hidden="true">{% for pasado in t.casillas %}<i{% if pasado %} class="pasado"{% endif %}></i>{% endfor %}</div>{% endif %}
+</div>

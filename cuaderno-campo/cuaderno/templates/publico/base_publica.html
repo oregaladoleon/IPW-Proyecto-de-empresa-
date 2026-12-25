@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block clase %}publica{% endblock %}
+{% block cuerpo %}
+{% with vista=request.resolver_match.url_name %}
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="marca" href="{% url 'cuaderno:inicio' %}"><svg class="marca-icono" aria-hidden="true"><use href="#i-marca"/></svg><span>Cuaderno de campo digital<small>SolucionesNorte</small></span></a>
+    <nav aria-label="Principal">
+      <a href="{% url 'cuaderno:planes' %}"{% if vista == "planes" %} aria-current="page"{% endif %}>Planes</a>
+      <a href="{% url 'cuaderno:equipo' %}"{% if vista == "equipo" %} aria-current="page"{% endif %}>Equipo</a>
+      <a class="boton" href="{% if perfil %}{% url 'cuaderno:panel' %}{% else %}{% url 'cuaderno:acceso' %}{% endif %}">{% if perfil %}Ir a mi cuaderno{% else %}Entrar{% endif %}</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">{% block contenido %}{% endblock %}</main>
+<footer class="pie">
+  <div class="ancho pie-fila">
+    <div><strong>SolucionesNorte Coop.</strong><p>Cuaderno de campo para el norte de Tenerife.</p></div>
+    <p class="pie-nota">Proyecto académico de Itinerario Personal para la Empleabilidad, ciclo de DAW. Es un prototipo: las personas, fincas y productos del cuaderno son ficticios.</p>
+    {% include "parciales/tamano.html" %}
+  </div>
+</footer>
+{% endwith %}
+{% endblock %}

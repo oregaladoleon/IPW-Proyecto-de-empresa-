@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block clase %}app{% endblock %}
+{% block cuerpo %}
+{% with vista=request.resolver_match.url_name %}
+<header class="lateral">
+  <a class="marca" href="{% url 'cuaderno:panel' %}"><svg class="marca-icono" aria-hidden="true"><use href="#i-marca"/></svg><span>Cuaderno de campo<small>SolucionesNorte</small></span></a>
+  <div class="activa"><span>{{ explotacion.nombre }}</span><small>{{ explotacion.titular }}</small></div>
+  <nav class="menu" aria-label="Cuaderno">
+    {% if perfil == "tecnico" %}<a class="solo-ancho" href="{% url 'cuaderno:explotaciones' %}"{% if vista == "explotaciones" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-explotaciones"/></svg>Explotaciones</a>{% endif %}
+    <a href="{% url 'cuaderno:panel' %}"{% if vista == "panel" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-panel"/></svg>Inicio</a>
+    <a href="{% url 'cuaderno:tratamientos' %}"{% if vista == "tratamientos" or vista == "tratamiento" or vista == "editar" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-tratamientos"/></svg>Tratamientos</a>
+    <a class="menu-nuevo" href="{% url 'cuaderno:nuevo' %}"{% if vista == "nuevo" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-nuevo"/></svg>Anotar</a>
+    <a href="{% url 'cuaderno:fincas' %}"{% if vista == "fincas" or vista == "finca" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-fincas"/></svg>Fincas</a>
+    <a class="solo-ancho" href="{% url 'cuaderno:productos' %}"{% if vista == "productos" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-productos"/></svg>Productos</a>
+    <a href="{% url 'cuaderno:informes' %}"{% if vista == "informes" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-informes"/></svg>Informes</a>
+    <a class="solo-ancho" href="{% url 'cuaderno:ayuda' %}"{% if vista == "ayuda" %} aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-ayuda"/></svg>Ayuda</a>
+  </nav>
+  <details class="mas">
+    <summary>Más</summary>
+    <div class="mas-panel">
+      {% if perfil == "tecnico" %}<a href="{% url 'cuaderno:explotaciones' %}">Explotaciones</a>{% endif %}
+      <a href="{% url 'cuaderno:productos' %}">Productos</a>
+      <a href="{% url 'cuaderno:ayuda' %}">Ayuda</a>
+      {% include "parciales/tamano.html" %}
+      <form method="post" action="{% url 'cuaderno:salir' %}">{% csrf_token %}<button class="boton-texto">Salir</button></form>
+    </div>
+  </details>
+  <div class="lateral-pie">
+    {% include "parciales/tamano.html" %}
+    <form method="post" action="{% url 'cuaderno:salir' %}">{% csrf_token %}<button class="boton-texto">Salir</button></form>
+  </div>
+</header>
+<main id="contenido" class="contenido">
+  {% for mensaje in messages %}<p class="mensaje" role="status">{{ mensaje }}</p>{% endfor %}
+  {% block contenido %}{% endblock %}
+  <p class="nota-demo">Prototipo con datos ficticios. No uses estos productos, dosis ni plazos en una finca real.</p>
+</main>
+{% endwith %}
+{% endblock %}

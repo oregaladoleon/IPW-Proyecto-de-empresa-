@@ -1,0 +1,61 @@
+{% extends "publico/base_publica.html" %}
+{% block titulo %}Tu explotación al día{% endblock %}
+{% block contenido %}
+<section class="portada">
+  <div class="ancho portada-texto">
+    <h1>Tu explotación al día, sin papeles ni complicaciones.</h1>
+    <div>
+      <p class="entrada">Anota cada tratamiento fitosanitario desde el móvil, sabe cuándo puedes cosechar y ten el informe listo para la inspección.</p>
+      <p class="acciones"><a class="boton boton-grande" href="{% url 'cuaderno:acceso' %}">Probar el cuaderno</a><a class="boton boton-claro boton-grande" href="{% url 'cuaderno:planes' %}">Ver planes</a></p>
+    </div>
+  </div>
+  {% include "parciales/ladera.html" %}
+</section>
+
+<section class="aviso-norma">
+  <div class="ancho aviso-fila">
+    <p class="aviso-fecha">1 de enero de 2027</p>
+    <p>Desde ese día, el registro de tratamientos fitosanitarios de uso profesional tiene que llevarse en formato electrónico. La libreta ya no basta.</p>
+  </div>
+</section>
+
+<section class="ancho bloque dos">
+  <div>
+    <h2>Del bancal al informe en tres pasos</h2>
+    <ol class="pasos">
+      <li><h3>Elige la parcela</h3><p>El cultivo y la superficie ya están puestos.</p></li>
+      <li><h3>Anota qué has aplicado</h3><p>Si la dosis se pasa o el producto no vale para ese cultivo, te avisa antes de guardar.</p></li>
+      <li><h3>Descarga el informe</h3><p>Por finca y por fechas, en PDF o para abrir en Excel.</p></li>
+    </ol>
+  </div>
+  <figure class="ficha-muestra">
+    <div class="ficha">
+      <p class="ficha-fecha">{{ ejemplo.fecha|date:"l, j \d\e F"|capfirst }}</p>
+      <h3>{{ ejemplo.producto.nombre }} contra {{ ejemplo.plaga|lower }}</h3>
+      <dl class="datos">
+        <div><dt>Parcela</dt><dd>{{ ejemplo.finca.nombre }}, {{ ejemplo.parcela.nombre|lower }}</dd></div>
+        <div><dt>Cultivo</dt><dd>{{ ejemplo.parcela.cultivo }}</dd></div>
+        <div><dt>Dosis</dt><dd>{{ ejemplo.dosis }} {{ ejemplo.producto.unidad }}/ha</dd></div>
+      </dl>
+      {% include "parciales/plazo.html" with t=ejemplo %}
+    </div>
+    <figcaption>Cada casilla es un día del plazo de seguridad. Cuando se llenan todas, puedes cosechar.</figcaption>
+  </figure>
+</section>
+
+<section class="banda">
+  <div class="ancho bloque">
+    <h2>Para quien trabaja la finca y para quien la asesora</h2>
+    <div class="dos perfiles">
+      <div><h3>Agricultores</h3><p>Fincas familiares, plataneras, viñas y frutales que necesitan cumplir con el registro sin aprender un programa complicado.</p><p>Letra grande, pocos botones y un solo formulario.</p></div>
+      <div><h3>Asesores y cooperativas</h3><p>Profesionales que llevan los cuadernos de varias explotaciones y quieren tenerlos en un mismo sitio.</p><p>Un vistazo basta para saber qué registros están sin terminar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ancho bloque cierre">
+  <h2>El primer mes es gratis</h2>
+  <p>Después, desde 9,90 € al mes. La prueba no tiene compromiso.</p>
+  <a class="boton boton-grande" href="{% url 'cuaderno:planes' %}">Comparar planes</a>
+</section>
+{% endblock %}

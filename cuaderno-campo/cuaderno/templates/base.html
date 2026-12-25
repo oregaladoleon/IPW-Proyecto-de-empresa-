@@ -1,0 +1,17 @@
+{% load static %}<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Cuaderno de campo digital{% endblock %} | SolucionesNorte</title>
+  <meta name="description" content="Registro de tratamientos fitosanitarios para fincas del norte de Tenerife.">
+  <link rel="icon" href="{% static 'cuaderno/img/icono.svg' %}" type="image/svg+xml">
+  <link rel="stylesheet" href="{% static 'cuaderno/css/estilos.css' %}">
+  <script src="{% static 'cuaderno/js/visual.js' %}" defer></script>
+</head>
+<body class="{% block clase %}{% endblock %}">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  {% include "parciales/iconos.html" %}
+  {% block cuerpo %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,30 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Tratamiento del {{ t.fecha|date:"j \d\e F" }}{% endblock %}
+{% block contenido %}
+<p class="volver"><a href="{% url 'cuaderno:tratamientos' %}">Volver a tratamientos</a></p>
+<div class="titulo-fila"><h1>{{ t.producto.nombre }}{% if t.plaga %} contra {{ t.plaga|lower }}{% endif %}</h1><a class="boton boton-claro" href="{% url 'cuaderno:editar' t.id %}">Editar</a></div>
+{% if not t.completo %}<p class="mensaje mensaje-falta">Falta {{ t.faltan|join:" y " }}. <a href="{% url 'cuaderno:editar' t.id %}">Completar registro</a></p>{% endif %}
+<div class="ficha ficha-ancha">
+  <p class="ficha-fecha">{{ t.fecha|date:"l, j \d\e F \d\e Y"|capfirst }}</p>
+  {% include "parciales/plazo.html" %}
+  <div class="dos">
+    <section><h2>Dónde</h2><dl class="datos">
+      <div><dt>Finca</dt><dd><a href="{% url 'cuaderno:finca' t.finca.id %}">{{ t.finca.nombre }}</a> ({{ t.finca.municipio }})</dd></div>
+      <div><dt>Parcela</dt><dd>{{ t.parcela.nombre }}</dd></div>
+      <div><dt>Cultivo</dt><dd>{{ t.parcela.cultivo }}, {{ t.parcela.variedad }}</dd></div>
+      <div><dt>Superficie tratada</dt><dd>{{ t.superficie }} ha</dd></div></dl></section>
+    <section><h2>Qué se aplicó</h2><dl class="datos">
+      <div><dt>Sustancia activa</dt><dd>{{ t.producto.sustancia }}</dd></div>
+      <div><dt>Nº de registro</dt><dd>{{ t.producto.registro }}</dd></div>
+      <div><dt>Dosis</dt><dd>{{ t.dosis }} {{ t.producto.unidad }}/ha</dd></div>
+      <div><dt>Cantidad total</dt><dd>{{ t.cantidad }} {{ t.producto.unidad }}</dd></div></dl></section>
+    <section><h2>Quién y cómo</h2><dl class="datos">
+      <div><dt>Persona que aplica</dt><dd>{{ t.aplicador }}</dd></div>
+      <div><dt>Nº ROPO</dt><dd>{{ t.ropo|default:"Sin anotar" }}</dd></div>
+      <div><dt>Equipo</dt><dd>{{ t.equipo|default:"Sin anotar" }}</dd></div></dl></section>
+    <section><h2>Resultado</h2><dl class="datos">
+      <div><dt>Eficacia</dt><dd>{{ t.eficacia|default:"Sin valorar" }}</dd></div>
+      <div><dt>Observaciones</dt><dd>{{ t.observaciones|default:"Ninguna" }}</dd></div></dl></section>
+  </div>
+</div>
+{% endblock %}

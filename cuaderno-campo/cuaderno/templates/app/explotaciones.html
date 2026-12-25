@@ -1,0 +1,16 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Explotaciones{% endblock %}
+{% block contenido %}
+<div class="titulo-fila"><h1>Explotaciones que llevas</h1><a class="boton boton-claro" href="{% url 'cuaderno:csv' %}?todas=1">Exportar todas (CSV)</a></div>
+<p class="entrada">{{ verificables }} de {{ filas|length }} tienen todos sus registros completos. Usas {{ fincas_total }} de las 25 fincas del plan Entidades.</p>
+<ul class="lista-explotaciones">
+{% for f in filas %}
+  <li>
+    <div><h2>{{ f.explotacion.nombre }}</h2><p>{{ f.explotacion.titular }}, {{ f.explotacion.municipio }}</p></div>
+    <div><p class="completos"><strong>{{ f.porcentaje }} %</strong> completos</p><div class="barra" aria-hidden="true"><i style="width:{{ f.porcentaje }}%"></i></div></div>
+    <p>{{ f.registros }} tratamientos{% if f.ultimo %}<small>Último: {{ f.ultimo|date:"j \d\e F" }}</small>{% endif %}{% if f.pendientes %}<span class="estado estado-falta">{{ f.pendientes }} por completar</span>{% endif %}</p>
+    <form method="post">{% csrf_token %}<button class="boton" name="explotacion" value="{{ f.explotacion.id }}" aria-label="Abrir el cuaderno de {{ f.explotacion.nombre }}">Abrir cuaderno</button></form>
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

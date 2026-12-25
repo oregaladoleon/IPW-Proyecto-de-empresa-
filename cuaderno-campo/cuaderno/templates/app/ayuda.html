@@ -1,0 +1,15 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Ayuda{% endblock %}
+{% block contenido %}
+<h1>Ayuda</h1>
+<div class="preguntas">
+  <details open><summary>¿Cómo anoto un tratamiento?</summary><p>Pulsa <a href="{% url 'cuaderno:nuevo' %}">Anotar</a>, elige la parcela y el producto, escribe la dosis y guarda. La superficie, tu nombre y tu número ROPO ya aparecen puestos.</p></details>
+  <details><summary>¿Qué es el plazo de seguridad?</summary><p>Los días que hay que esperar entre el tratamiento y la cosecha. En cada ficha ves una casilla por día: cuando se llenan todas, puedes cosechar.</p></details>
+  <details><summary>¿Qué significa «Faltan datos»?</summary><p>Que el registro está guardado pero le falta algo obligatorio, como el equipo de aplicación. Ábrelo y pulsa «Completar registro».</p></details>
+  <details><summary>¿Qué es el número ROPO?</summary><p>El que identifica a cada persona en el Registro Oficial de Productores y Operadores de Medios de Defensa Fitosanitaria.</p></details>
+  <details><summary>¿Cómo saco el informe?</summary><p>Entra en <a href="{% url 'cuaderno:informes' %}">Informes</a>, elige fechas y finca, y pulsa «Imprimir o guardar en PDF».</p></details>
+</div>
+<section class="seccion"><h2>¿Necesitas hablar con alguien?</h2><p>Escríbenos a soporte@solucionesnorte.example y te ayudamos.</p></section>
+<section class="seccion"><h2>Datos de la demostración</h2><p>Lo que anotas se guarda solo mientras dura esta visita.</p>
+<form method="post" action="{% url 'cuaderno:restablecer' %}">{% csrf_token %}<button class="boton boton-claro">Restablecer datos de ejemplo</button></form></section>
+{% endblock %}

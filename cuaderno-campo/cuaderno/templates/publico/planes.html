@@ -1,0 +1,25 @@
+{% extends "publico/base_publica.html" %}
+{% block titulo %}Planes y precios{% endblock %}
+{% block contenido %}
+<div class="ancho bloque">
+  <h1>Planes y precios</h1>
+  <p class="entrada">Primer mes gratis en todos los planes. Con el pago anual te ahorras dos meses.</p>
+  <div class="planes">
+    {% for plan in planes %}
+    <section class="plan">
+      <h2>{{ plan.nombre }}</h2>
+      <p class="plan-publico">{{ plan.publico }}</p>
+      <p class="precio"><strong>{{ plan.mes }} €</strong> al mes</p>
+      <p class="precio-anual">o {{ plan.anio }} € al año</p>
+      <ul>{% for punto in plan.incluye %}<li>{{ punto }}</li>{% endfor %}</ul>
+      <a class="boton boton-claro" href="{% url 'cuaderno:acceso' %}">Probar el plan {{ plan.nombre }}</a>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="pista">Precios sin IGIC.</p>
+  <div class="dos extras">
+    <section><h2>¿Prefieres que lo preparemos nosotros?</h2><p>Por un pago único de 35,00 € damos de alta tus fincas y cargamos tus datos iniciales.</p></section>
+    <section><h2>Trae a un vecino</h2><p>Si otro agricultor se registra gracias a ti, los dos tenéis un mes gratis.</p></section>
+  </div>
+</div>
+{% endblock %}

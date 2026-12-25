@@ -1,0 +1,17 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}{{ finca.nombre }}{% endblock %}
+{% block contenido %}
+<p class="volver"><a href="{% url 'cuaderno:fincas' %}">Volver a fincas</a></p>
+<h1>{{ finca.nombre }}</h1>
+<p class="entrada">{{ finca.municipio }}, a {{ finca.altitud }} m de altitud. {{ finca.superficie }} ha en total.</p>
+<section class="seccion"><h2>Parcelas</h2>
+  <ul class="bancales">
+  {% for p in parcelas %}
+    <li><div><h3>{{ p.parcela.nombre }}</h3><p>{{ p.parcela.cultivo }}, {{ p.parcela.variedad }}. {{ p.parcela.superficie }} ha.</p></div>
+    <p>{% if p.bloqueo %}<span class="estado estado-plazo">Cosecha desde el {{ p.bloqueo.fin_plazo|date:"j \d\e F" }}</span>{% else %}<span class="estado estado-ok">Se puede cosechar</span>{% endif %}</p>
+    <a class="boton boton-claro" href="{% url 'cuaderno:nuevo' %}?parcela={{ p.parcela.id }}">Anotar aquí</a></li>
+  {% endfor %}
+  </ul></section>
+<section class="seccion"><h2>Tratamientos de esta finca</h2>
+{% if tratamientos %}{% include "parciales/tabla_tratamientos.html" with lista=tratamientos %}{% else %}<p class="vacio">Todavía no hay tratamientos anotados en esta finca.</p>{% endif %}</section>
+{% endblock %}

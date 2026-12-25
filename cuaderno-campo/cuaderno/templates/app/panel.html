@@ -1,0 +1,36 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Inicio{% endblock %}
+{% block contenido %}
+<div class="titulo-fila"><h1>{{ explotacion.nombre }}</h1><a class="boton" href="{% url 'cuaderno:nuevo' %}">Anotar tratamiento</a></div>
+
+<section class="seccion" aria-labelledby="t-plazos">
+  <h2 id="t-plazos">Parcelas que aún no se pueden cosechar</h2>
+  {% for t in en_plazo %}
+  <article class="aviso-plazo">
+    <h3><a href="{% url 'cuaderno:tratamiento' t.id %}">{{ t.finca.nombre }}, {{ t.parcela.nombre|lower }}</a><small>{{ t.parcela.cultivo }}, tratada con {{ t.producto.nombre }}</small></h3>
+    {% include "parciales/plazo.html" %}
+  </article>
+  {% empty %}<p>Ninguna parcela está en plazo de seguridad. Puedes cosechar en todas.</p>{% endfor %}
+</section>
+
+<div class="dos">
+  <section class="seccion" aria-labelledby="t-pend">
+    <h2 id="t-pend">Por revisar</h2>
+    <ul class="pendientes">
+      {% for t in incompletos %}<li><a href="{% url 'cuaderno:editar' t.id %}">Completar el tratamiento del {{ t.fecha|date:"j \d\e F" }}</a><small>Falta: {{ t.faltan|join:", " }}</small></li>{% endfor %}
+      {% for p in productos_aviso %}<li><a href="{% url 'cuaderno:productos' %}">{{ p.nombre }}</a><small>{% if p.queda_poco %}Quedan {{ p.existencias }} {{ p.unidad }}{% endif %}{% if p.queda_poco and p.caduca_pronto %}. {% endif %}{% if p.caduca_pronto %}Caduca el {{ p.caducidad|date:"j \d\e F" }}{% endif %}</small></li>{% endfor %}
+    </ul>
+  </section>
+  <section class="seccion" aria-labelledby="t-traza">
+    <h2 id="t-traza">Registros completos</h2>
+    <p class="cifra">{{ porcentaje }} %</p>
+    <div class="barra" aria-hidden="true"><i style="width:{{ porcentaje }}%"></i></div>
+    <p>{{ total }} tratamientos anotados. {% if incompletos %}Con {{ incompletos|length }} por completar.{% else %}Todos listos para una inspección.{% endif %}</p>
+  </section>
+</div>
+
+<section class="seccion" aria-labelledby="t-ult">
+  <div class="titulo-fila"><h2 id="t-ult">Últimos tratamientos</h2><a href="{% url 'cuaderno:tratamientos' %}">Ver todos</a></div>
+  {% include "parciales/tabla_tratamientos.html" with lista=ultimos %}
+</section>
+{% endblock %}

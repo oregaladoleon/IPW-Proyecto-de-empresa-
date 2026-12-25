@@ -1,0 +1,3 @@
+{% if not t.completo %}<span class="estado estado-falta">Faltan datos</span>{% endif %}
+{% if t.en_plazo %}<span class="estado estado-plazo">Quedan {{ t.dias_restantes }} d</span>
+{% elif t.completo %}<span class="estado estado-ok">Al día</span>{% endif %}

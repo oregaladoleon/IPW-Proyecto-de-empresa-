@@ -1,0 +1,14 @@
+<table class="tabla tabla-fichas">
+  <thead><tr><th scope="col">Fecha</th><th scope="col">Producto y motivo</th><th scope="col">Parcela</th><th scope="col">Cantidad</th><th scope="col">Estado</th></tr></thead>
+  <tbody>
+  {% for t in lista %}
+    <tr>
+      <td class="nowrap">{{ t.fecha|date:"j b Y" }}</td>
+      <td><a class="enlace-fila" href="{% url 'cuaderno:tratamiento' t.id %}">{{ t.producto.nombre }}</a><small>{{ t.plaga }}</small></td>
+      <td>{{ t.finca.nombre }}, {{ t.parcela.nombre|lower }}<small>{{ t.parcela.cultivo }}</small></td>
+      <td class="nowrap">{{ t.cantidad }} {{ t.producto.unidad }}</td>
+      <td>{% include "parciales/estado.html" %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>

@@ -1,0 +1,18 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Fincas{% endblock %}
+{% block contenido %}
+<h1>Fincas</h1>
+<ul class="lista-fincas">
+{% for f in fincas %}
+  <li>
+    <div><h2><a href="{% url 'cuaderno:finca' f.finca.id %}">{{ f.finca.nombre }}</a></h2><p>{{ f.finca.municipio }}, a {{ f.finca.altitud }} m de altitud</p></div>
+    <dl class="datos">
+      <div><dt>Cultivos</dt><dd>{{ f.finca.cultivos }}</dd></div>
+      <div><dt>Superficie</dt><dd>{{ f.finca.superficie }} ha</dd></div>
+      <div><dt>Tratamientos</dt><dd>{{ f.registros }}</dd></div>
+    </dl>
+    <p>{% if f.en_plazo %}<span class="estado estado-plazo">{{ f.en_plazo }} en plazo de seguridad</span>{% else %}<span class="estado estado-ok">Se puede cosechar</span>{% endif %}</p>
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

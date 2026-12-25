@@ -1,0 +1,18 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Tratamientos{% endblock %}
+{% block contenido %}
+<div class="titulo-fila"><h1>Tratamientos</h1><a class="boton" href="{% url 'cuaderno:nuevo' %}">Anotar tratamiento</a></div>
+<form class="filtros" method="get" role="search">
+  <div class="campo campo-ancho"><label for="q">Buscar</label><input type="search" id="q" name="q" value="{{ q }}" placeholder="Producto, plaga o cultivo"></div>
+  <div class="campo"><label for="finca">Finca</label><select id="finca" name="finca"><option value="">Todas</option>{% for f in fincas %}{% with id=f.id|stringformat:"d" %}<option value="{{ id }}"{% if id == finca_sel %} selected{% endif %}>{{ f.nombre }}</option>{% endwith %}{% endfor %}</select></div>
+  <div class="campo"><label for="estado">Estado</label><select id="estado" name="estado">
+    <option value="">Todos</option>
+    <option value="plazo"{% if estado == "plazo" %} selected{% endif %}>En plazo de seguridad</option>
+    <option value="cumplido"{% if estado == "cumplido" %} selected{% endif %}>Plazo cumplido</option>
+    <option value="incompleto"{% if estado == "incompleto" %} selected{% endif %}>Faltan datos</option></select></div>
+  <button class="boton boton-claro">Filtrar</button>
+</form>
+{% if filtrando %}<p>{{ tratamientos|length }} de {{ total }} tratamientos. <a href="{% url 'cuaderno:tratamientos' %}">Quitar filtros</a></p>{% endif %}
+{% if tratamientos %}{% include "parciales/tabla_tratamientos.html" with lista=tratamientos %}
+{% else %}<p class="vacio">No hay tratamientos con esos filtros. Prueba con otra finca o quita el texto de búsqueda.</p>{% endif %}
+{% endblock %}

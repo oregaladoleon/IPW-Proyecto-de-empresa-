@@ -1,0 +1,42 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}{% if t %}Editar tratamiento{% else %}Anotar tratamiento{% endif %}{% endblock %}
+{% block contenido %}
+<h1>{% if t %}Editar tratamiento{% else %}Anotar tratamiento{% endif %}</h1>
+{% if form.errors %}<p class="mensaje mensaje-error" role="alert">No se ha guardado. Revisa los campos marcados en rojo.</p>{% endif %}
+<form method="post" class="formulario" novalidate data-tratamiento>
+  {% csrf_token %}
+  <div class="formulario-campos">
+    <fieldset><legend>Dónde y cuándo</legend><div class="rejilla">
+      {% include "parciales/campo.html" with campo=form.fecha %}
+      {% include "parciales/campo.html" with campo=form.superficie %}
+      {% include "parciales/campo.html" with campo=form.parcela clase="campo-ancho" %}
+    </div></fieldset>
+    <fieldset><legend>Qué se aplicó</legend><div class="rejilla">
+      {% include "parciales/campo.html" with campo=form.plaga clase="campo-ancho" %}
+      {% include "parciales/campo.html" with campo=form.producto clase="campo-ancho" %}
+      {% include "parciales/campo.html" with campo=form.dosis %}
+      <datalist id="plagas">{% for p in plagas %}<option value="{{ p }}">{% endfor %}</datalist>
+    </div></fieldset>
+    <fieldset><legend>Quién y cómo</legend><div class="rejilla">
+      {% include "parciales/campo.html" with campo=form.aplicador %}
+      {% include "parciales/campo.html" with campo=form.ropo %}
+      {% include "parciales/campo.html" with campo=form.equipo %}
+      {% include "parciales/campo.html" with campo=form.eficacia %}
+      {% include "parciales/campo.html" with campo=form.observaciones clase="campo-ancho" %}
+    </div></fieldset>
+  </div>
+  <aside class="resumen" data-resumen hidden aria-live="polite">
+    <h2>Antes de guardar</h2>
+    <dl class="datos">
+      <div><dt>Cultivo</dt><dd data-r="cultivo">Elige una parcela</dd></div>
+      <div><dt>Dosis máxima</dt><dd data-r="maxima">Elige un producto</dd></div>
+      <div><dt>Producto necesario</dt><dd data-r="cantidad">Falta la dosis</dd></div>
+      <div><dt>Cosecha desde</dt><dd data-r="cosecha">Elige un producto</dd></div>
+    </dl>
+    <p class="resumen-aviso" data-r="aviso" hidden></p>
+  </aside>
+    <p class="acciones formulario-pie"><button class="boton boton-grande">{% if t %}Guardar cambios{% else %}Guardar tratamiento{% endif %}</button>
+    <a href="{% if t %}{% url 'cuaderno:tratamiento' t.id %}{% else %}{% url 'cuaderno:tratamientos' %}{% endif %}">Cancelar</a></p>
+</form>
+{{ ayuda_js|json_script:"ayuda-js" }}
+{% endblock %}

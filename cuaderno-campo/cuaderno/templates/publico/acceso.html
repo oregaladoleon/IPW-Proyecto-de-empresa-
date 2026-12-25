@@ -1,0 +1,13 @@
+{% extends "publico/base_publica.html" %}
+{% block titulo %}Entrar{% endblock %}
+{% block contenido %}
+<div class="ancho bloque">
+  <h1>Elige cómo quieres entrar</h1>
+  <p class="entrada">En la versión final cada persona entrará con su usuario y contraseña. En este prototipo basta con elegir un perfil.</p>
+  <form method="post" class="dos accesos">
+    {% csrf_token %}
+    <button class="acceso" name="perfil" value="agricultor"><strong>Entrar como agricultora</strong><span>Carmen Delgado lleva tres fincas en La Orotava, Buenavista y San Juan de la Rambla. Plan Profesional.</span></button>
+    <button class="acceso" name="perfil" value="tecnico"><strong>Entrar como asesor técnico</strong><span>Javier Méndez lleva los cuadernos de cuatro explotaciones del norte. Plan Entidades.</span></button>
+  </form>
+</div>
+{% endblock %}

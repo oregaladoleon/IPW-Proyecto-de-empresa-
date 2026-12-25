@@ -1,0 +1,17 @@
+{% extends "app/base_app.html" %}
+{% block titulo %}Productos{% endblock %}
+{% block contenido %}
+<h1>Productos</h1>
+<p class="entrada">Lo que tienes en el almacén, con su dosis máxima y su plazo de seguridad.</p>
+<table class="tabla tabla-fichas">
+  <thead><tr><th scope="col">Producto</th><th scope="col">Cultivos</th><th scope="col">Dosis máxima</th><th scope="col">Plazo</th><th scope="col">Existencias</th><th scope="col">Caduca</th></tr></thead>
+  <tbody>{% for p in productos %}
+    <tr><td><strong>{{ p.nombre }}</strong><small>{{ p.sustancia }}. Reg. {{ p.registro }}</small></td>
+    <td data-t="Cultivos">{{ p.cultivos|join:", " }}</td>
+    <td data-t="Dosis máxima" class="nowrap">{{ p.dosis_max }} {{ p.unidad }}/ha</td>
+    <td data-t="Plazo" class="nowrap">{% if p.plazo %}{{ p.plazo }} días{% else %}Sin plazo{% endif %}</td>
+    <td data-t="Existencias" class="nowrap">{{ p.existencias }} {{ p.unidad }}{% if p.queda_poco %} <span class="estado estado-falta">Queda poco</span>{% endif %}</td>
+    <td data-t="Caduca" class="nowrap">{{ p.caducidad|date:"j b Y" }}{% if p.caduca_pronto %} <span class="estado estado-falta">Pronto</span>{% endif %}</td></tr>
+  {% endfor %}</tbody>
+</table>
+{% endblock %}

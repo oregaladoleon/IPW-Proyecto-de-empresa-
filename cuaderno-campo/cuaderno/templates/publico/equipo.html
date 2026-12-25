@@ -1,0 +1,24 @@
+{% extends "publico/base_publica.html" %}
+{% block titulo %}Equipo{% endblock %}
+{% block contenido %}
+<div class="ancho bloque">
+  <h1>Una cooperativa de cuatro socios</h1>
+  <p class="entrada">Queremos facilitar una gestión agrícola transparente y accesible, que proteja el medio ambiente y acompañe a los productores locales en su adaptación digital.</p>
+  <ul class="equipo">{% for nombre, cargo in equipo %}<li><strong>{{ nombre }}</strong><span>{{ cargo }}</span></li>{% endfor %}</ul>
+</div>
+<div class="banda"><div class="ancho bloque dos">
+  <section><h2>Lo que nos importa</h2>
+    <dl class="lista-def">
+      <div><dt>Accesibilidad</dt><dd>Pantallas claras para quien usa poco el ordenador.</dd></div>
+      <div><dt>Privacidad</dt><dd>Los datos de cada explotación son suyos. No se venden.</dd></div>
+      <div><dt>Utilidad</dt><dd>Menos tiempo de papeleo e informes fiables.</dd></div>
+      <div><dt>Compromiso con Canarias</dt><dd>Contribuir a renovar el sector primario de Tenerife.</dd></div>
+    </dl></section>
+  <section><h2>Objetivos de Desarrollo Sostenible</h2>
+    <dl class="lista-def">
+      <div><dt>ODS 2: Hambre cero</dt><dd>Una agricultura más sostenible, con más control y trazabilidad.</dd></div>
+      <div><dt>ODS 9: Industria, innovación e infraestructura</dt><dd>Herramientas digitales al alcance de las explotaciones pequeñas.</dd></div>
+      <div><dt>ODS 12: Producción y consumo responsables</dt><dd>Un uso de fitosanitarios que se puede seguir y revisar.</dd></div>
+    </dl></section>
+</div></div>
+{% endblock %}
